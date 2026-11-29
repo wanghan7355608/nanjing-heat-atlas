@@ -41,7 +41,7 @@
 
 ## 本地运行
 
-需要 Python 3.12 和 Node.js 24。首次安装及重新生成数据需要联网；已经提交的派生数据可直接用于前端演示。
+需要 Python 3.12 及以上（本机在 Python 3.13.15 实测通过）和 Node.js 24（实测 v24.21.0）。首次安装及重新生成数据需要联网；已经提交的派生数据可直接用于前端演示。
 
 ```powershell
 python -m pip install -r requirements-dev.txt
