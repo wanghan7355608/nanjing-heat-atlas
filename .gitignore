@@ -8,3 +8,6 @@ __pycache__/
 .DS_Store
 data/raw/
 *.log
+
+# 现场演示脚本的临时备份
+.demo-backup/
