@@ -1,5 +1,7 @@
 # 南京城市热环境与绿地分析平台
 
+> 项目分工与 AI 使用范围见 [CONTRIBUTIONS.md](CONTRIBUTIONS.md)。
+
 [在线演示](https://wanghan7355608.github.io/nanjing-heat-atlas/) · [数据与方法](docs/methodology.md)
 
 一次关于城市地表热环境的可复现分析：从真实 Landsat 8 Level-2 影像出发，完成质量控制、地表温度与 NDVI 计算、500 米空间网格统计，并把结果呈现在可交互 WebGIS 中。原始影像、处理代码与派生数据都在仓库里，可以从头复现到同一组数字。
